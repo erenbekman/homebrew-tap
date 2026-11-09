@@ -1,13 +1,12 @@
 cask "hither" do
-  version "0.1.2"
-  sha256 "84e31de8be64737ed736aa47467e275d539707b8988fcc719a0dc50b149fed1a"
+  version "0.2.0"
+  sha256 "266e58c62087422d35cd219d65ff5654e587b7b8528a34a4ba04f10576cd3746"
 
-  url "https://github.com/erenbekman/hither/releases/download/v#{version}/Hither_#{version}_aarch64.dmg"
+  url "https://github.com/erenbekman/hither/releases/download/v#{version}/Hither_#{version}_universal.dmg"
   name "Hither"
   desc "PRs, deploys and agents in the menu bar"
   homepage "https://erenbekman.github.io/hither/"
 
-  depends_on arch: :arm64
   depends_on macos: ">= :ventura"
   auto_updates true
 
@@ -22,8 +21,8 @@ cask "hither" do
   ]
 
   caveats <<~EOS
-    If you installed the Claude Code hooks, remove them first from
-    Hither → Settings → Claude Code → Remove hooks.
+    If you installed hooks for Claude Code, Codex, Copilot CLI or opencode,
+    remove them first from Hither → Settings → Connections → Remove.
     Tokens stay in your login Keychain under the service "dev.hither.app".
   EOS
 end
