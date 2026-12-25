@@ -1,10 +1,10 @@
 cask "hither" do
-  version "0.2.0"
-  sha256 "266e58c62087422d35cd219d65ff5654e587b7b8528a34a4ba04f10576cd3746"
+  version "0.3.0"
+  sha256 "566cfdb3711cd244149900347810d0b10dfacfbd49520b72264c0ea56d98c548"
 
   url "https://github.com/erenbekman/hither/releases/download/v#{version}/Hither_#{version}_universal.dmg"
   name "Hither"
-  desc "PRs, deploys and agents in the menu bar"
+  desc "Pull requests, checks and deploys in the menu bar"
   homepage "https://erenbekman.github.io/hither/"
 
   depends_on macos: ">= :ventura"
